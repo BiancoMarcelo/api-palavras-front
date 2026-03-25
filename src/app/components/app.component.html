@@ -1,0 +1,12 @@
+<h1>Minhas Palavras</h1>
+
+<ul>
+  @for (palavra of palavras; track palavra.id) {
+    <li>
+      <strong>{{ palavra.termo }}</strong>
+      @if (palavra.etiquetas && palavra.etiquetas.length > 0) {
+        <span> - Etiquetas: {{ palavra.etiquetas.length }}</span>
+      }
+    </li>
+  }
+</ul>
